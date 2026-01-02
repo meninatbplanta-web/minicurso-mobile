@@ -154,11 +154,13 @@ export const lessons: Lesson[] = [
 
 export function isLessonUnlocked(releaseDate: string): boolean {
   // For demo purposes, we can uncomment the line below to unlock all lessons
-  // return true;
+  return true;
   
+  /* 
   const now = new Date();
   const release = new Date(releaseDate);
   return now >= release;
+  */
 }
 
 export function getDaysUntilRelease(releaseDate: string): number {
