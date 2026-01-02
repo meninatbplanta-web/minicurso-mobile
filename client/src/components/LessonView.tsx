@@ -18,7 +18,7 @@ export function LessonView({ lesson, onBack, onComplete, isCompleted }: LessonVi
   return (
     <div className="animate-in slide-in-from-bottom-10 fade-in duration-500 pb-20">
       {/* Sticky Header */}
-      <div className="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 px-4 py-3 flex items-center gap-3 shadow-sm">
+      <div className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 px-4 py-3 flex items-center gap-3 shadow-sm">
         <Button variant="ghost" size="icon" onClick={onBack} className="rounded-full hover:bg-gray-100">
           <ArrowLeft className="w-5 h-5" />
         </Button>
@@ -30,7 +30,7 @@ export function LessonView({ lesson, onBack, onComplete, isCompleted }: LessonVi
       </div>
 
       {/* Video Section */}
-      <div className="w-full aspect-video bg-black sticky top-[60px] z-40 shadow-lg">
+      <div className="w-full aspect-video bg-black shadow-lg">
         <iframe 
           width="100%" 
           height="100%" 
@@ -103,7 +103,7 @@ export function LessonView({ lesson, onBack, onComplete, isCompleted }: LessonVi
         <div className="h-12"></div>
 
         {/* Action Button */}
-        <div className="fixed bottom-0 left-0 right-0 p-4 bg-white/80 dark:bg-gray-900/80 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 z-50 flex justify-center">
+        <div className="mt-8 p-4 flex justify-center">
           <Button 
             size="lg" 
             className={cn(
